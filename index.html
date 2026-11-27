@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Social media design proposal for CPSB by Nael Designer.">
+<meta name="theme-color" content="#050b16">
+<meta property="og:title" content="Social media design proposal for CPSB">
+<meta property="og:description" content="Nael Designer Â· Launch offer from R$ 400/month.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050b16'/%3E%3Cpath d='M9 23V9h3l8 10V9h3v14h-3l-8-10v10z' fill='%23F2C346'/%3E%3C/svg%3E"><title>Proposta Nael Designer para CPSB</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Nunito+Sans:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)} body{margin:0}
+  /* Layout: full-bleed photo cover, then a single navy column with gold as the only accent */
+  :root{
+    --bg:#050b16; --bg-2:#081326; --card:#0b1a33; --navy:#1D3F67; --navy-soft:rgba(29,63,103,.35);
+    --ink:#fff; --soft:#c9d3e2; --muted:#8c9ab0; --dim:#5d6b82; --line:#16274a;
+    --gold:#F2C346; --gold-soft:rgba(242,195,70,.12);
+    --serif:Newsreader,Georgia,serif; --sans:"Nunito Sans",Arial,sans-serif; --mono:"Roboto Mono",ui-monospace,monospace;
+    color-scheme:dark;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding-block:0;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .wrap > *{min-width:0}
+  a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+  h1{font-size:clamp(40px,6.4vw,76px)}
+  h2{font-size:clamp(30px,4vw,46px);margin:14px 0 18px}
+  h3{font-size:24px}
+  p.lead{font-size:19px;color:var(--soft);max-width:640px}
+  section{padding:96px 0;border-top:1px solid var(--line)}
+  section:nth-of-type(even){background:var(--bg-2)}
+  em{font-style:italic;color:var(--gold)}
+
+  /* Cover */
+  .hero{position:relative;overflow:hidden;border-top:none;padding:0;min-height:640px;display:flex;flex-direction:column;
+    background:linear-gradient(160deg,#0d2547,#050b16)}
+  .hero-img{position:absolute;inset:0;background:url("cover.jpg") center 60%/cover no-repeat}
+  .hero::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,rgba(5,11,22,.92) 0%,rgba(5,11,22,.7) 45%,rgba(5,11,22,.15) 100%),
+               linear-gradient(0deg,var(--bg) 0%,rgba(5,11,22,0) 35%)}
+  .hero > header,.hero > .hero-body{position:relative;z-index:1}
+  header{padding:28px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .mark{font-family:var(--mono);font-size:13px;letter-spacing:.2em;color:var(--soft)}
+  .mark b{color:var(--gold);font-weight:500}
+  .date{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.1em}
+  .hero-body{flex:1;display:flex;align-items:center;padding:60px 0 110px}
+  .hero h1{margin:22px 0 26px;max-width:760px}
+  .hero .cta{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
+  .credit{position:absolute;right:max(20px,env(safe-area-inset-right,0px));bottom:18px;z-index:1;font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.45);letter-spacing:.08em}
+
+  .btn{display:inline-block;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    padding:15px 26px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;transition:.2s}
+  .btn:hover{background:var(--ink);color:var(--bg)}
+  .btn.gold{background:var(--gold);border-color:var(--gold);color:#050b16}
+  .btn.gold:hover{background:#fff;border-color:#fff}
+
+  /* Price */
+  .price-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:40px}
+  .price-card{background:var(--card);border:1px solid var(--line);padding:40px;min-width:0}
+  .price-card.main{border-color:var(--gold);background:linear-gradient(180deg,var(--gold-soft),transparent 60%),var(--card)}
+  .tag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:#050b16;background:var(--gold);padding:5px 10px;margin-bottom:22px}
+  .tag.ghost{background:transparent;color:var(--soft);border:1px solid var(--navy)}
+  .amount{font-family:var(--serif);font-size:72px;line-height:1;font-variant-numeric:tabular-nums}
+  .amount small{font-family:var(--sans);font-size:18px;color:var(--muted);margin-left:6px}
+  .amount.after{font-size:52px;color:var(--soft)}
+  .usd{font-family:var(--mono);font-size:18px;color:var(--gold);margin-top:12px;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+  .usd small{color:var(--muted);font-size:13px}
+  .after + .usd{font-size:16px}
+  .fx{margin-top:22px;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+  .breakdown i{font-style:normal;color:var(--muted)}
+  .note{color:var(--muted);font-size:15px;margin-top:14px}
+  .breakdown{margin-top:28px;border-top:1px solid var(--line)}
+  .breakdown div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .breakdown span:last-child{font-family:var(--mono);color:var(--gold);text-align:right}
+
+  /* Scope */
+  .list{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+  .item{background:var(--bg);padding:34px 32px}
+  .num{font-family:var(--mono);color:var(--gold);font-size:13px;letter-spacing:.14em;transition:letter-spacing .35s ease}
+  .item h3{margin:12px 0 10px}
+  .item p{color:var(--soft);font-size:16px}
+  .swatches{display:flex;gap:10px;margin-top:16px}
+  .swatches span{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.15)}
+
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;margin-top:36px;font-size:16px;min-width:520px}
+  th{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    text-align:left;font-weight:400;padding:0 16px 14px 0;border-bottom:1px solid var(--navy)}
+  td{padding:18px 16px 18px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+  td:first-child{color:#fff;font-weight:600}
+  .yes{color:var(--gold);font-family:var(--mono)}
+  .no{color:var(--dim);font-family:var(--mono)}
+
+  /* Ideas */
+  .ideas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+  .idea{aspect-ratio:4/5;max-width:100%;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;justify-content:space-between;
+    background:linear-gradient(160deg,#12305a,#050b16 75%)}
+  .idea:nth-child(even){background:linear-gradient(160deg,#2a2410,#050b16 75%)}
+  .idea .eyebrow{font-size:10px}
+  .idea h4{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2}
+  .idea small{font-size:13px;color:var(--muted)}
+
+  /* Terms */
+  .cond{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+  .cond div{position:relative;padding-top:18px}
+  .cond div::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--gold);transform-origin:left}
+  .cond h3{font-size:21px;margin-bottom:8px}
+  .cond p{color:var(--soft);font-size:15px}
+
+  .closing{text-align:center;padding:120px 0;background:radial-gradient(ellipse at 50% 0%,var(--navy-soft),transparent 70%),var(--bg)!important}
+  .closing h2{max-width:720px;margin:16px auto 20px}
+  .closing p{color:var(--soft);max-width:560px;margin:0 auto}
+  .closing .cta{margin-top:40px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:inherit}
+
+  @media (max-width:860px){
+    .price-grid,.list,.cond{grid-template-columns:1fr}
+    .ideas{grid-template-columns:repeat(2,1fr)}
+    section{padding:72px 0}
+    .price-card{padding:30px}
+    .amount{font-size:58px}
+    .hero{min-height:560px}
+    .hero::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(5,11,22,.75) 55%,rgba(5,11,22,.55) 100%)}
+  }
+
+  /* ===== Motion ===== */
+  @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+  @keyframes kenburns{from{transform:scale(1.12)}to{transform:scale(1)}}
+  @keyframes drift{0%,100%{transform:scale(1) translateX(0)}50%{transform:scale(1.04) translateX(-1.2%)}}
+  @keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+  @keyframes glow{0%,100%{text-shadow:0 0 0 rgba(242,195,70,0)}50%{text-shadow:0 0 28px rgba(242,195,70,.5)}}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(242,195,70,.45)}50%{box-shadow:0 0 0 12px rgba(242,195,70,0)}}
+
+  .hero-img{animation:kenburns 2.4s cubic-bezier(.2,.7,.2,1) both, drift 24s 2.4s ease-in-out infinite}
+  header .wrap{animation:rise .8s ease both}
+  .hero .eyebrow{animation:rise .8s .25s ease both}
+  .hero h1{animation:rise 1s .4s ease both}
+  .hero .lead{animation:rise 1s .6s ease both}
+  .hero .cta{animation:rise 1s .8s ease both}
+  .hero h1 em{animation:glow 3.5s 1.6s ease-in-out infinite}
+
+  .btn.gold{background-image:linear-gradient(110deg,var(--gold) 40%,#fff3c4 50%,var(--gold) 60%);background-size:200% 100%;animation:shimmer 3.2s linear infinite}
+  .btn.gold:hover{background-image:none}
+  .closing .btn.gold{animation:shimmer 3.2s linear infinite,pulse 2.4s ease-in-out infinite}
+
+  .price-card,.idea{transition:transform .35s ease,border-color .35s ease}
+  .item{transition:background-color .35s ease}
+  .price-card:hover{transform:translateY(-6px)}
+  .item:hover{background:var(--card)}
+  .item:hover .num{letter-spacing:.22em}
+  .idea:hover{transform:translateY(-8px) rotate(-1deg);border-color:var(--gold)}
+  tbody tr{transition:background-color .25s ease}
+  tbody tr:hover{background:rgba(242,195,70,.05)}
+
+  .js .reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .cond div.reveal::before{transform:scaleX(0);transition:transform .9s .3s ease}
+  .js .cond div.reveal.in::before{transform:scaleX(1)}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1!important;transform:none!important}
+  }
+</style>
+</head>
+<body>
+<!-- COVER -->
+<section class="hero">
+  <div class="hero-img" role="img" aria-label="Luxury villa with a pool at dusk"></div>
+  <header>
+    <div class="wrap">
+      <div class="mark">NAEL DESIGNER · PROPOSAL FOR <b>CPSB</b></div>
+      <div class="date">NOV · 2026</div>
+    </div>
+  </header>
+  <div class="hero-body">
+    <div class="wrap">
+      <div class="eyebrow">Social media design plan</div>
+      <h1>A brand that earns <em>trust</em> from the very first post.</h1>
+      <p class="lead">Social media design for CPSB, the payment layer for foreign investment in Brazil. Clear, premium visuals that explain a guided, secure process to international buyers.</p>
+      <div class="cta">
+        <a class="btn gold" href="#pricing">See pricing</a>
+        <a class="btn" href="#scope">What's included</a>
+      </div>
+    </div>
+  </div>
+  <span class="credit">Photo: Fernando Álvarez Rodríguez / Unsplash</span>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="eyebrow">Investment</div>
+    <h2>A launch offer.</h2>
+    <p class="lead">An introductory rate for the first three months while the operation gains traction. After that, the plan continues at the regular rate.</p>
+
+    <div class="price-grid">
+      <div class="price-card main">
+        <span class="tag">Months 1 to 3</span>
+        <div class="amount">R$ <span class="count" data-to="400">400</span><small>/month</small></div>
+        <div class="usd">≈ US$ <span class="count" data-to="73">73</span> <small>/month</small></div>
+        <p class="note">Special launch rate.</p>
+        <div class="breakdown">
+          <div><span>Social media designs</span><span>8 / month</span></div>
+          <div><span>Price per design</span><span>R$ 50 <i>· ≈ US$ 9</i></span></div>
+          <div><span>Formats</span><span>feed · stories · carousel</span></div>
+          <div><span>Revision rounds</span><span>1 per design</span></div>
+        </div>
+      </div>
+      <div class="price-card">
+        <span class="tag ghost">From month 4</span>
+        <div class="amount after">R$ <span class="count" data-to="650">650</span><small>/month</small></div>
+        <div class="usd">≈ US$ <span class="count" data-to="118">118</span> <small>/month</small></div>
+        <p class="note">Same scope at the regular rate. If demand grows, the plan can be adjusted together.</p>
+        <div class="breakdown">
+          <div><span>Extra designs</span><span>R$ 80 <i>· ≈ US$ 15</i> each</span></div>
+          <div><span>Extra revision round</span><span>R$ 30 <i>· ≈ US$ 5</i></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="fx">Billed in Brazilian reais (BRL). US dollar amounts are approximate, at US$ 1 = R$ 5.50 (Nov 27, 2026).</p>
+  </div>
+</section>
+
+<!-- SCOPE -->
+<section id="scope">
+  <div class="wrap">
+    <div class="eyebrow">What's included</div>
+    <h2>Four deliverables, every month.</h2>
+
+    <div class="list">
+      <div class="item">
+        <div class="num">SOCIAL MEDIA</div>
+        <h3>8 designs per month</h3>
+        <p>Ready-to-post designs for Instagram and other social channels, in English or Portuguese for CPSB's international audience.</p>
+      </div>
+      <div class="item">
+        <div class="num">BRAND IDENTITY</div>
+        <h3>Blue and gold, always</h3>
+        <p>CPSB's blue and gold palette and typography applied to every design, so the profile is instantly recognisable and matches cpsb.io.</p>
+        <div class="swatches" aria-hidden="true"><span style="background:#1D3F67"></span><span style="background:#F2C346"></span><span style="background:#050b16"></span><span style="background:#ffffff"></span></div>
+      </div>
+      <div class="item">
+        <div class="num">FORMATS</div>
+        <h3>Feed, stories and carousels</h3>
+        <p>Each design is delivered in the right size for where it will be posted, including multi-slide carousels that explain a process step by step.</p>
+      </div>
+      <div class="item">
+        <div class="num">REVISIONS</div>
+        <h3>1 round per design</h3>
+        <p>Every design gets one round of changes before the final version, which keeps the process quick and predictable.</p>
+      </div>
+    </div>
+
+    <div class="table-scroll"><table>
+      <thead><tr><th>Item</th><th>Included</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Design creation</td><td class="yes">Yes</td><td>8 per month</td></tr>
+        <tr><td>Feed, stories and carousel formats</td><td class="yes">Yes</td><td>Sized for each placement</td></tr>
+        <tr><td>Final high-resolution files</td><td class="yes">Yes</td><td>Delivered at the end of each month</td></tr>
+        <tr><td>Copywriting</td><td class="no">No</td><td>Text and information are provided by CPSB</td></tr>
+        <tr><td>Posting and profile management</td><td class="no">No</td><td>Can be added in a future plan</td></tr>
+        <tr><td>Paid ads</td><td class="no">No</td><td>Outside the scope of this plan</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- IDEAS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Content ideas</div>
+    <h2>What a month could look like.</h2>
+    <p class="lead">Topic suggestions drawn from what cpsb.io already explains. The final calendar and all copy are defined and approved by CPSB.</p>
+
+    <div class="ideas">
+      <div class="idea"><span class="eyebrow">Process</span><h4>From the first call to your keys.</h4><small>Carousel with the 6 steps</small></div>
+      <div class="idea"><span class="eyebrow">Route A</span><h4>You don't need crypto.</h4><small>Paying by bank transfer</small></div>
+      <div class="idea"><span class="eyebrow">Route B</span><h4>Already hold crypto? The process adapts.</h4><small>Paying with stablecoins</small></div>
+      <div class="idea"><span class="eyebrow">Trust</span><h4>CPSB never holds your money.</h4><small>Brand post</small></div>
+      <div class="idea"><span class="eyebrow">Costs</span><h4>One service fee. No surprises.</h4><small>Explaining the fee</small></div>
+      <div class="idea"><span class="eyebrow">Brazil</span><h4>What is Pix?</h4><small>Explainer for foreign buyers</small></div>
+      <div class="idea"><span class="eyebrow">Documents</span><h4>What you need to buy.</h4><small>Checklist in stories</small></div>
+      <div class="idea"><span class="eyebrow">FAQ</span><h4>How long does it take?</h4><small>Frequently asked questions series</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- TERMS -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Terms</div>
+    <h2>How we work.</h2>
+    <div class="cond">
+      <div><h3>Payment</h3><p>Monthly and in advance, by the 5th of each month, via Pix.</p></div>
+      <div><h3>Turnaround</h3><p>Designs delivered within 5 business days of receiving the copy and materials.</p></div>
+      <div><h3>Materials</h3><p>Copy, logos and information are sent by CPSB. Late materials don't roll over to the next month.</p></div>
+      <div><h3>Content</h3><p>All information about services, fees and regulation shown in the designs is provided and approved by CPSB.</p></div>
+      <div><h3>Term</h3><p>Month-to-month. Either party may end it with 30 days' notice.</p></div>
+      <div><h3>Files</h3><p>At the end of each month, CPSB receives all final designs in high resolution.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="wrap">
+    <div class="eyebrow">Next step</div>
+    <h2>Let's give CPSB the presence it deserves.</h2>
+    <p>Once accepted, we start with a short call to plan the first month's content.</p>
+    <div class="cta">
+      <a class="btn gold" href="https://wa.me/5584921486106?text=Hi%20Nael%2C%20we%20accept%20the%20social%20media%20design%20proposal%20for%20CPSB." target="_blank" rel="noopener">Accept proposal</a>
+      <a class="btn" href="mailto:natanaelfreitas932@gmail.com?subject=CPSB%20proposal">Send an email</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Nael Designer · Social Media Design</span>
+    <span><a href="https://wa.me/5584921486106" target="_blank" rel="noopener">+55 84 92148-6106</a> · natanaelfreitas932@gmail.com</span>
+    <span>Proposal valid for 15 days</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+
+  var targets = document.querySelectorAll('section:not(.hero) h2, section:not(.hero) .lead, .price-card, .item, table, .idea, .cond div, .closing .cta');
+  var vh = window.innerHeight;
+  targets.forEach(function(el){
+    if (el.getBoundingClientRect().top < vh) return;
+    el.classList.add('reveal');
+    var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+    el.style.transitionDelay = Math.min(sib, 7) * 90 + 'ms';
+  });
+
+  function show(el){
+    el.classList.add('in');
+    el.querySelectorAll('.count').forEach(countUp);
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting){ show(e.target); io.unobserve(e.target); } });
+  }, {threshold: .15});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  setTimeout(function(){ document.querySelectorAll('.reveal:not(.in)').forEach(function(el){ el.classList.add('in'); }); }, 3000);
+
+  function countUp(el){
+    if (el.dataset.done) return; el.dataset.done = 1;
+    var to = +el.dataset.to, t0 = null, dur = 1400;
+    function step(t){
+      if (!t0) t0 = t;
+      var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(to * e);
+      if (p < 1) requestAnimationFrame(step); else el.textContent = to;
+    }
+    requestAnimationFrame(step);
+  }
+})();
+</script>
+
+</body>
+</html>
